@@ -153,7 +153,7 @@ Claude: 输出判例分析报告 + 证据索引
 
 ---
 
-## 7. 与 [`tyc-legal-assistant`](../tyc-legal-assistant/) 边界
+## 7. 与 [`tyc-legal-assistant`](https://github.com/tyc-tech/tyc-legal-assistant) 边界
 
 | 维度 | `tyc-vibe-lawyering` | `tyc-legal-assistant` |
 |------|---------------------|----------------------|
